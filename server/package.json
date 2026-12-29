@@ -1,0 +1,15 @@
+{
+  "name": "kaidun-team-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Kaidun Customer Care team collaboration server (LAN, zero external dependencies).",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}
