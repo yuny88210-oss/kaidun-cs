@@ -67,13 +67,21 @@ node src/main.js
 
 ## 安装
 
+**从 npm 安装（推荐）：**
+
+```sh
+dsh plugin --profile web add kaidun-cs
+```
+
+或在 DeepSeek Harness 的「插件 → 添加插件」最上面的输入框填 `kaidun-cs`。
+
 **从 GitHub 安装：**
 
 ```sh
 dsh plugin --profile web add github:yuny88210-oss/kaidun-cs
 ```
 
-或在 DeepSeek Harness 的「插件 → 发现 / 添加插件」里填仓库地址 `https://github.com/yuny88210-oss/kaidun-cs`。安装后重启或刷新页面，侧边栏会出现「凯顿客服」。
+或在「添加插件」里填仓库地址 `https://github.com/yuny88210-oss/kaidun-cs`。安装完成后如果插件处于未启用状态，点“启用”（或重启 / 刷新页面），侧边栏会出现「凯顿客服」。
 
 **本地安装（开发时）：** 在插件管理器中选择「安装插件 → 选择本地插件目录」（本仓库根目录），或在配置档案中引用本目录作为本地依赖并启用捆绑包。安装后刷新页面即可。
 

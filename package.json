@@ -1,10 +1,19 @@
 {
   "name": "kaidun-cs",
-  "version": "1.1.1",
+  "version": "1.1.2",
   "description": "Kaidun Customer Care — an Amazon US FBM seller customer-service chat desk for DeepSeek Harness: AI reply generation, order tracking, reply templates, knowledge base and optional LAN team collaboration.",
   "type": "module",
   "license": "MIT",
   "author": "yuny88210-oss",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "amazon",
+    "fbm",
+    "customer-service",
+    "customer-support",
+    "helpdesk"
+  ],
   "repository": {
     "type": "git",
     "url": "https://github.com/yuny88210-oss/kaidun-cs.git"
