@@ -1,5 +1,5 @@
-window.__ModuleLoader__.load({
-  id: '@local/kaidun-cs',
+﻿window.__ModuleLoader__.load({
+  id: 'kaidun-cs',
   factory(require) {
     const React = require('react');
     const h = React.createElement;

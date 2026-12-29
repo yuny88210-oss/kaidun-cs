@@ -1,6 +1,6 @@
 {
   "name": "kaidun-cs",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Kaidun Customer Care — an Amazon US FBM seller customer-service chat desk for DeepSeek Harness: AI reply generation, order tracking, reply templates, knowledge base and optional LAN team collaboration.",
   "type": "module",
   "license": "MIT",
